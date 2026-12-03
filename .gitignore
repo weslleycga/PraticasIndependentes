@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+# arquivos gerados ao rodar os scripts da prática 5
+clientes_validos.json
+resumo_log.txt
+resultado_validacao.txt
+boletim.txt
+relatorio_*.txt

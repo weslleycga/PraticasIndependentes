@@ -1,0 +1,10 @@
+codigo,nome,categoria,quantidade,preco
+P001,Teclado USB,Informática,15,89.90
+P002,Mouse sem fio,Informática,30,59.90
+P003,Cadeira de escritório,Móveis,5,749.00
+P004,Monitor 24 polegadas,Informática,8,899.00
+P005,Mesa em L,Móveis,2,1199.90
+P006,Caneta azul (cx 50),Papelaria,40,35.50
+P007,Caderno 10 matérias,Papelaria,0,28.90
+X8,Produto com código errado,Papelaria,3,10.00
+P009,Grampeador,Papelaria,dez,22.00
